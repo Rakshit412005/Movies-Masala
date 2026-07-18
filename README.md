@@ -1,7 +1,7 @@
 
 Movies Zone
 
-Welcome to Movies Zone, the ultimate destination for movie lovers!
+Welcome to Movies Zone, the ultimate destination for movie lovers.
 
 Movie Zone is a comprehensive online platform dedicated to all things cinema. Whether you're a casual movie-goer or a dedicated film buff, Movies Zone has something for everyone.
 
