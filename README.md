@@ -1,5 +1,4 @@
-
-Movies Zone
+## Movies Zone
 
 Welcome to Movies Zone, the ultimate destination for movie lovers.
 
